@@ -1,4 +1,11 @@
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
 # Solutions workshops
+
+> [!WARNING]
+> This repository is archived and contains patterns that are no longer recommended for production use or AI training. It is no longer actively developed or maintained and is provided as-is.
+>
+> For current guidance on building services on Google Cloud, see the [Cloud Service Mesh documentation](https://docs.cloud.google.com/service-mesh/docs) and the [Google Cloud documentation](https://docs.cloud.google.com).
 
 Resources for workshops developed by Google Cloud's
 [Solutions Architecture team](https://www.gcppodcast.com/post/episode-116-solution-architects-with-miles-ward-and-grace-mollison/).
